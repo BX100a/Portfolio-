@@ -1,0 +1,343 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #0f0f0f;
+  color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background-color: #0f0f0f;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  padding-left: 5px
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 40px;
+  background-color: #111;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  padding-right: 8px;
+  margin-left: -4px
+}
+
+.hero-text span {
+  color: #888;
+}
+
+.hero-text p {
+  margin-top: 10px;
+  color: #ccc;
+}
+
+.hero-img img {
+  border-radius: 25%;
+  width: 150px;
+  height: 150px;
+  object-fit: fill;
+}
+
+.about {
+  display: flex;
+  padding: 80px 40px;
+  background-color: #151515;
+  align-items: center;
+  gap: 40px;
+}
+
+.about-img img {
+  border-radius: 20px;
+  width: 75px;
+  height: auto;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  margin-bottom: 30px;
+  color: #aaa;
+}
+
+.skills {
+  width: 100%;
+}
+
+.skill {
+  margin-bottom: 15px;
+}
+
+.skill span {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.bar {
+  height: 8px;
+  background: #333;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+.bar::after {
+  content: '';
+  display: block;
+  height: 100%;
+  background: #00ff99;
+  border-radius: 4px;
+}
+
+.bar.html::after { width: 90%; }
+.bar.css::after { width: 85%; }
+.bar.sass::after { width: 75%; }
+.bar.php::after { width: 65%; }
+.bar.js::after { width: 80%; }
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #0f0f0f;
+  font-size: 0.9rem;
+  color: #666;
+}
+/* style.css */
+body {
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.section {
+  padding: 80px 20px;
+}
+
+.grid {
+  display: grid;
+  gap: 24px;
+}
+
+.grid-cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.button {
+  background: white;
+  color: black;
+  padding: 12px 24px;
+  border-radius: 8px;
+}
+.bg-blacktext-whitepy-20px-8{
+  background-color: #f0f00
+}
+.bg-blue-400py-12rounded-lgfont-semibold{
+  background-color: blue;
+  justify-items: center;
+  padding-left: 70px;
+  height: 60px;
+  padding-top: 20px;
+  border-radius: 10px;
+  position: relative;
+  font-weight: 500;
+}
+.bg-green-700py-12rounded-lgfont-semibold{
+  background-color: green;
+  padding-left: 90px;
+  padding-top: 20px;
+  border-radius: 10px;
+  font-weight: 500
+}
+.bg-pink-600py-12rounded-lgfont-semibold{
+  background-color: pink;
+  padding-left: 70px;
+  height: 60px;
+  padding-top: 20px;
+  border-radius: 10px;
+  font-weight: 500
+}
+.bg-orange-400py-12rounded-lgfont-semibold{
+  background-color: orange;
+  padding-left: 70px;
+  padding-top: 20px;
+  border-radius: 10px;
+  font-weight: 500
+}
+.bg-green-400py-12rounded-lgfont-semibold{
+  background-color: greenyellow;
+  padding-left: 75px;
+  height: 60px;
+  padding-top: 20px;
+  border-radius: 10px;
+  font-weight: 500
+}
+.bg-purple-400py-12rounded-lgfont-semibold{
+  background-color: purple;
+  padding-left: 70px;
+  padding-top: 20px;
+  border-radius: 10px;
+  font-weight: 500
+}
+.space-y-4{
+  padding-left: 10px;
+  height: 100px
+}
+.mymail{
+  padding-top: 10px;
+  text-decoration: none
+}
+.mymail a{
+  text-decoration: none;
+  color: white;
+  padding-left: 2px
+}
+.myphone{
+  padding-top: 5px;
+}
+.myloc{
+  padding-top: 5px;
+}
+.glasscard{
+  background-color: rgba(225, 225, 225, 0.08);
+  border: 1px solid
+  rgba(225, 225, 225, 0.15);
+  border-radius: 10px;
+  padding: 30px 20px;
+  backdrop-filter: blur(10px);
+  box-sizing: 0px 8px 32px;
+  rgba(0, 0, 0, 0.3)
+  color: white;
+}
+.email{
+  color: white;
+  padding-top:5px;
+}
+.name{
+  padding-top: 5px
+}
+.name1{
+  background-color: white;
+  border-radius: 5px;
+  outline: none;
+  height: 20px;
+  color: white
+}
+.email1{
+  background-color: white;
+  border-radius: 5px;
+  outline: none;
+  height: 20px;
+  color: white
+}
+.message{
+  padding-top: 5px;
+}
+.message1{
+  background-color: white;
+  border-radius: 5px;
+  outline: none;
+  color: white;
+  justify-items: center
+}
+.btn{
+  background-color: red;
+  color: white;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  padding-left: 1px;
+  padding-right: 1px;
+  border-radius: 5px;
+}
+.ne{
+  justify-items: center;
+  display: flex
+}
+.meg{
+  justify-items: center;
+  display: flex;
+  padding-top: 5px;
+  padding-left: 50px;
+}
+.btn1{
+  padding-left: 150px;
+  padding-top: 10px;
+}
+.con{
+  justify-items: center;
+  padding-top: 20px;
+}
+.down{
+  background-color: green;
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+  padding-bottom: 2px;
+  padding-top: 2px;
+  padding-left: 1px;
+  padding-right: 1px;
+  justify-items: center;
+}
+.down a{
+  justify-content: center;
+}
+.res{
+  justify-items: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.word{
+  justify-items: center
+}
+.wrd{
+  justify-items: center;
+  padding-left: 120px
+}
+span{
+  justify-items: center
+}
+.p texdow{
+  justify-items: center;
+  padding-left: 2px;
+}
+.dolo{
+  justify-items: center;
+  padding-left: 155px;
+  padding-top: 10px;
+}
+.fff{
+  padding-top: 10px;
+  padding-left: 180px;
+  padding-bottom: 10px;
+}
